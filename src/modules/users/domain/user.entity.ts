@@ -1,4 +1,5 @@
 import  { Column, CreateDateColumn, Entity, PrimaryGeneratedColumn } from 'typeorm';
+import { Exclude } from 'class-transformer';
 
 export enum UserRole {
     CLIENT = 'client',
@@ -29,6 +30,7 @@ export class User {
     score: number;
 
     @Column()
+    @Exclude()
     password_hash: string;
 
     @CreateDateColumn()
