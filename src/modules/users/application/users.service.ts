@@ -17,7 +17,8 @@ export class UserService {
         throw new ConflictException('Email já cadastrado');
     }
     
-    return this.usersRepository.create(user);}
+    return this.usersRepository.create(user);
+    }
 
     async findByEmail(email: string) {
         return this.usersRepository.findByEmail(email);
