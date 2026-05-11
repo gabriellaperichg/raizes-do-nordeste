@@ -18,4 +18,8 @@ export class UserService {
     }
     
     return this.usersRepository.create(user);}
+
+    async findByEmail(email: string) {
+        return this.usersRepository.findByEmail(email);
+    }
 }
