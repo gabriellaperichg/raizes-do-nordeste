@@ -1,7 +1,7 @@
 import { Column, Entity, PrimaryGeneratedColumn } from 'typeorm';
 
 @Entity('units')
-export  class Unit {
+export class Unit {
     @PrimaryGeneratedColumn()
     id: number;
 
