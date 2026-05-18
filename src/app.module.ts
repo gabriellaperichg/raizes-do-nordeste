@@ -6,6 +6,7 @@ import { AuthModule } from './modules/auth/auth.module';
 import { UnitsModule } from './modules/units/units.module';
 import { ProductsModule } from './modules/products/products.module';
 import { ProductsUnitsModule } from './modules/products-units/products-units.module';
+import { OrderModule } from './modules/orders/orders.module';
 
 @Module({
   imports: [
@@ -15,6 +16,7 @@ import { ProductsUnitsModule } from './modules/products-units/products-units.mod
     UnitsModule,
     ProductsModule,
     ProductsUnitsModule,
+    OrderModule,
     TypeOrmModule.forRootAsync({
       imports: [ConfigModule],
       useFactory: (config: ConfigService) => {
