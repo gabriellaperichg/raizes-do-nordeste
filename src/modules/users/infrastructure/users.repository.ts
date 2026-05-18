@@ -26,4 +26,8 @@ export class UsersRepository {
         return this.repository.findOne({ where: { id } });
     }
 
+    async update(user: User): Promise<User> {
+    return this.repository.save(user);
+}
+
 }

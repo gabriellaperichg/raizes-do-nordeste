@@ -8,6 +8,7 @@ import { ProductsModule } from './modules/products/products.module';
 import { ProductsUnitsModule } from './modules/products-units/products-units.module';
 import { OrderModule } from './modules/orders/orders.module';
 import { PaymentModule } from './modules/payments/payments.module';
+import { LoyaltyModule } from './modules/loyalty/loyalty.module';
 
 @Module({
   imports: [
@@ -19,6 +20,7 @@ import { PaymentModule } from './modules/payments/payments.module';
     ProductsUnitsModule,
     OrderModule,
     PaymentModule,
+    LoyaltyModule,
     TypeOrmModule.forRootAsync({
       imports: [ConfigModule],
       useFactory: (config: ConfigService) => {
